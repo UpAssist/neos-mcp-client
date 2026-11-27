@@ -1,5 +1,7 @@
 # @upassist/neos-mcp
 
+> **Alleen voor ontwikkelaarstoegang.** Redacteuren hebben dit niet nodig: zie Editor access in de bridge.
+
 **MCP server that connects AI assistants to Neos CMS.** Works with Claude Code, Cursor, and any other tool that supports the [Model Context Protocol](https://modelcontextprotocol.io).
 
 This is the client-side component. It runs locally on your machine and translates MCP tool calls into HTTP requests to the [UpAssist.Neos.Mcp](https://github.com/UpAssist/neos-mcp) bridge running inside your Neos installation.
