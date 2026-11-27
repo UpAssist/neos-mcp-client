@@ -9,6 +9,7 @@
   "scripts": {
     "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --outfile=dist/index.js",
     "typecheck": "tsc --noEmit",
+    "export-tools": "esbuild src/exportTools.ts --bundle --platform=node --target=node20 --outfile=.export-build/exportTools.js --log-level=warning && node .export-build/exportTools.js",
     "start": "node dist/index.js",
     "dev": "node --import=tsx src/index.ts",
     "prepublishOnly": "npm run build",
